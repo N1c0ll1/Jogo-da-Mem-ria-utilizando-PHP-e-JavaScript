@@ -1,0 +1,3 @@
+function recarregarPagina() {
+      location.reload();
+    }
